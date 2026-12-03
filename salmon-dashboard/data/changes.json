@@ -1,33 +1,24 @@
 {
- "generated_at": "2026-11-25T18:45:22+00:00",
- "compared_to": "2026-11-18T17:27:09+00:00",
+ "generated_at": "2026-12-03T10:31:18+00:00",
+ "compared_to": "2026-11-25T18:45:22+00:00",
  "items": [
   {
    "category": "export",
-   "title": "New week 2026 W47: fresh salmon 76.15 NOK/kg",
-   "detail": "Price +3.7% w/w, -9.9% y/y. Volume 25,761 t (-3.4% w/w, +7.2% y/y).",
+   "title": "New week 2026 W48: fresh salmon 77.17 NOK/kg",
+   "detail": "Price +1.3% w/w, -6.5% y/y. Volume 26,372 t (+2.4% w/w, +9.0% y/y).",
    "severity": "info",
    "company": false,
-   "value": 76.15,
-   "delta_pct": 3.7
-  },
-  {
-   "category": "biomass",
-   "title": "New biomass month 2026-10: 904,955 t salmon standing biomass (+1.4% y/y)",
-   "detail": "Harvest 188,712 t WFE (+6.0% y/y); 3.7 million fish dead (0.83% of stock); feed 229,061 t; smolt released 35.3 million.",
-   "severity": "notable",
-   "company": false,
-   "value": null,
-   "delta_pct": null
+   "value": 77.17,
+   "delta_pct": 1.3
   },
   {
    "category": "fx",
-   "title": "EUR/NOK 10.778 (2026-11-25)",
-   "detail": "Weekly average 10.747, +1.2% w/w",
+   "title": "EUR/NOK 10.684 (2026-12-02)",
+   "detail": "Weekly average 10.695, -0.3% w/w",
    "severity": "info",
    "company": false,
-   "value": 10.7778,
-   "delta_pct": 1.2
+   "value": 10.684,
+   "delta_pct": -0.3
   }
  ]
 }
