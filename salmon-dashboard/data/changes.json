@@ -1,24 +1,51 @@
 {
- "generated_at": "2026-12-03T10:31:18+00:00",
- "compared_to": "2026-11-25T18:45:22+00:00",
+ "generated_at": "2026-12-09T23:37:24+00:00",
+ "compared_to": "2026-12-03T10:31:18+00:00",
  "items": [
   {
    "category": "export",
-   "title": "New week 2026 W48: fresh salmon 77.17 NOK/kg",
-   "detail": "Price +1.3% w/w, -6.5% y/y. Volume 26,372 t (+2.4% w/w, +9.0% y/y).",
+   "title": "New week 2026 W49: fresh salmon 78.88 NOK/kg",
+   "detail": "Price +2.2% w/w, -11.2% y/y. Volume 26,451 t (+0.3% w/w, +11.4% y/y).",
    "severity": "info",
    "company": false,
-   "value": 77.17,
-   "delta_pct": 1.3
+   "value": 78.88,
+   "delta_pct": 2.2
+  },
+  {
+   "category": "company",
+   "title": "Mowi locality removed from register: TEDNEVIK (45141)",
+   "detail": "PO3 UTSIRA",
+   "severity": "notable",
+   "company": true,
+   "value": null,
+   "delta_pct": null
+  },
+  {
+   "category": "company",
+   "title": "Mowi locality capacity 704,589 → 699,129 t",
+   "detail": "",
+   "severity": "info",
+   "company": true,
+   "value": null,
+   "delta_pct": -0.8
+  },
+  {
+   "category": "industry",
+   "title": "Industry sea localities in register 981 → 980",
+   "detail": "",
+   "severity": "info",
+   "company": false,
+   "value": null,
+   "delta_pct": null
   },
   {
    "category": "fx",
-   "title": "EUR/NOK 10.684 (2026-12-02)",
-   "detail": "Weekly average 10.695, -0.3% w/w",
+   "title": "EUR/NOK 10.703 (2026-12-09)",
+   "detail": "Weekly average 10.714, +0.1% w/w",
    "severity": "info",
    "company": false,
-   "value": 10.684,
-   "delta_pct": -0.3
+   "value": 10.703,
+   "delta_pct": 0.1
   }
  ]
 }

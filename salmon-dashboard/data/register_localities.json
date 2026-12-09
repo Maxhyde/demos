@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:31:18+00:00",
+ "generated_at": "2026-12-09T23:37:24+00:00",
  "localities": [
   {
    "n": 10029,
@@ -1490,8 +1490,8 @@
    "n": 11015,
    "name": "BRATTHOLMEN",
    "pa": "8",
-   "lat": 65.90735,
-   "lon": 12.22097,
+   "lat": 65.91053,
+   "lon": 12.22197,
    "cap": 4680.0,
    "mowi": true,
    "sole": false,
@@ -1854,8 +1854,8 @@
    "n": 11273,
    "name": "SKYSSELVIKA V",
    "pa": "8",
-   "lat": 67.24303,
-   "lon": 15.39887,
+   "lat": 67.24188,
+   "lon": 15.39792,
    "cap": 2200.0,
    "mowi": false,
    "sole": false,
@@ -3076,6 +3076,7 @@
    "status": "AKTIV",
    "holders": [
     "E. KARSTENSEN FISKEOPPDRETT AS",
+    "FLOKENES FISKEFARM AS",
     "MARØ HAVBRUK A/S"
    ]
   },
@@ -9096,7 +9097,8 @@
    "holders": [
     "EDELFARM AS",
     "LOVUNDLAKS SJØ AS",
-    "SELSØYVIK HAVBRUK AS"
+    "SELSØYVIK HAVBRUK AS",
+    "WENBERG FISKEOPPDRETT AS"
    ]
   },
   {
@@ -13788,8 +13790,8 @@
    "n": 45124,
    "name": "LAUKELANDSØYNA",
    "pa": "4",
-   "lat": 61.31783,
-   "lon": 4.915,
+   "lat": 61.31805,
+   "lon": 4.91388,
    "cap": 3120.0,
    "mowi": false,
    "sole": false,
@@ -13869,20 +13871,6 @@
    "holders": [
     "HELGELAND LAKS AS",
     "NOVA SEA HAVBRUK AS"
-   ]
-  },
-  {
-   "n": 45141,
-   "name": "TEDNEVIK",
-   "pa": "3",
-   "lat": 59.3095,
-   "lon": 4.91962,
-   "cap": 5460.0,
-   "mowi": true,
-   "sole": true,
-   "status": "AKTIV",
-   "holders": [
-    "MOWI SEAWATER NORWAY AS"
    ]
   },
   {
